@@ -1,0 +1,8 @@
+## All proprietary files from this list, unless pinned and noted otherwise, are
+## from ThorLite.20251223.155812
+
+# Controller firmware
+vendor/firmware/mcuapp_firmware.bin
+
+# Speaker amplifier
+vendor/firmware/aw883xx_acf.bin

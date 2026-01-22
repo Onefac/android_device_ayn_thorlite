@@ -9,6 +9,9 @@ from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
 )
+from extract_utils_ayn import (
+    add_generated_mcuapp_firmware_txt,
+)
 
 namespace_imports = [
     'vendor/ayn/sxr2130p-common',
@@ -24,6 +27,8 @@ module = ExtractUtilsModule(
     namespace_imports=namespace_imports,
     extract_fns=extract_fns,
 )
+
+add_generated_mcuapp_firmware_txt(module)
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
