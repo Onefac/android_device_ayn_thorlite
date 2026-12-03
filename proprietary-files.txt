@@ -6,3 +6,6 @@ vendor/firmware/mcuapp_firmware.bin
 
 # Speaker amplifier
 vendor/firmware/aw883xx_acf.bin
+
+# Sensors
+vendor/etc/sensors/config/kona_hdk_qmi8658_0.json
